@@ -11,7 +11,7 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/api/auth")
-@CrossOrigin(origins = "https://onifel.github.io/WebResponsiveDrinkina/")
+@CrossOrigin(origins = "https://onifel.github.io")
 public class AuthController {
 
     private final OtpService otpService;
